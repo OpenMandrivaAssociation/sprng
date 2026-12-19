@@ -1,6 +1,6 @@
 Name:		sprng
 Version:	5.0
-Release:	1
+Release:	2
 Group:		Sciences/Mathematics
 License:	GPL
 Summary:	Scalable Parallel Pseudo Random Number Generators Library
@@ -40,7 +40,7 @@ Mathematical Software, 26: 436-461.
 #-----------------------------------------------------------------------
 %prep
 %setup -q -n sprng2.0
-%patch0 -p1
+%patch 0 -p1
 perl -pi -e 's|^(F77 = )|${1}gfortran|;'			\
 	 -e "s|^#(MPIDIR = ).*|\$1`mpic++ --showme:compile`|;"	\
 	 -e "s|^#(MPILIB = ).*|\$1`mpic++ --showme:link`|;"	\
